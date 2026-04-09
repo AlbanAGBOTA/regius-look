@@ -1,0 +1,177 @@
+.hero-container {
+    padding: 20px 40px;
+    background: white;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f2f4f1;
+    border-radius: 40px;
+    padding: 20px 50px;
+    min-height: 380px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-text h1 {
+    font-size: 2.2rem;
+    font-weight: 900;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    transform: rotate(-3deg);
+    transition: all 0.3s ease;
+
+
+}
+
+.hero-text span {
+    display: inline-block;
+    padding: 2px 15px;
+    margin-bottom: 5px;
+    transition: all 0.3s ease;
+    margin-left: 100px;
+}
+
+.hero-text span:hover {
+    transform: translateY(-3px);
+}
+
+.bg-white {
+    background: white;
+    font-size: 24px;
+}
+
+.bg-yellow {
+    background: #e8d669;
+    font-size: 24px;
+}
+
+.hero-subtitle {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 25px;
+    margin-left: 100px;
+
+}
+
+.cta-button {
+    background: black;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 12px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    margin-left: 100px;
+    /* padding: 12px 30px; */
+    /* font-size: 0.95rem; */
+}
+
+.cta-button:hover {
+    background: #111;
+    transform: scale(1.05);
+}
+
+/* image */
+/* IMAGE CONTAINER */
+.hero-img-container {
+    position: relative;
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* 👉 décale vers l’intérieur */
+    margin-right: 130px;
+}
+
+/* IMAGE */
+.hero-model {
+    width: 120%;
+    max-height: 500px;
+    object-fit: contain;
+
+    position: absolute;
+    opacity: 0;
+    transform: translateX(40px) scale(0.2);
+    transition: all 0.8s ease;
+}
+
+/* image active */
+.hero-model.active {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+}
+
+.hero-model.active {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.15));
+}
+
+/* ============================= */
+/* TRAITS DESIGN */
+/* ============================= */
+
+
+.hero-slash {
+    backdrop-filter: blur(333px);
+    opacity: 0.95;
+    position: absolute;
+    height: 120%;
+    width: 50px;
+    background: white;
+    border-radius: 10px;
+    /* 🔥 centrage parfait */
+    top: 50%;
+    transform: translateY(-50%) rotate(15deg);
+    z-index: 3;
+}
+
+/* premier trait */
+.slash-1 {
+    width: 10px;
+    left: 10%;
+    height: 350px;
+
+}
+
+/* deuxième trait */
+.slash-2 {
+    width: 10px;
+    right: 30%;
+    opacity: 0.9;
+    height: 350px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .hero-img-container {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}

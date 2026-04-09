@@ -1,0 +1,234 @@
+/* =========================
+   GLOBAL
+========================= */
+.shop-page {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+.shop-top {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background: #111;
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.shop-top span {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.shop-top span.active {
+    color: #D4AF37;
+    opacity: 1;
+    border-bottom: 2px solid #D4AF37;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.shop-container {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    flex: 1;
+    overflow: hidden;
+}
+
+.products-section {
+    flex: 1;
+    padding-left: 40px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.product-tabs button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* =========================
+   SIDEBAR (FILTERS)
+========================= */
+.filters {
+    width: 220px;
+    border-right: 1px solid #eee;
+    padding-right: 20px;
+    flex-shrink: 0;
+    overflow-y: auto;
+}
+
+.filters h3 {
+    font-size: 14px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.filters p {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #555;
+    cursor: pointer;
+}
+
+.filter-block {
+    margin-bottom: 25px;
+}
+
+.filter-block label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+/* SIZES */
+.sizes span {
+    border: 1px solid #ddd;
+    padding: 6px 10px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+/* COLORS */
+.colors span {
+    width: 18px;
+    height: 18px;
+    display: inline-block;
+    border-radius: 50%;
+    margin-right: 6px;
+    cursor: pointer;
+}
+
+.black {
+    background: black;
+}
+
+.white {
+    background: #eee;
+}
+
+.red {
+    background: red;
+}
+
+/* =========================
+   TABS
+========================= */
+.product-tabs {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.product-tabs button {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.product-tabs button.active {
+    background: #D4AF37;
+    color: black;
+}
+
+/* =========================
+   COUNT
+========================= */
+.count {
+    margin: 15px 0;
+    font-size: 13px;
+}
+
+/* =========================
+   PRODUCT GRID (SCROLL ICI)
+========================= */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 35px;
+
+    flex: 1;
+    overflow-y: auto;
+}
+
+/* =========================
+   PRODUCT CARD
+========================= */
+.product-card {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGE */
+.img-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* ZOOM */
+.img-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+/* BADGE */
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: black;
+    color: white;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+/* HEART */
+.heart {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: white;
+    border-radius: 50%;
+    padding: 6px 9px;
+    font-size: 14px;
+}
+
+/* TEXT */
+.category {
+    font-size: 12px;
+    color: #777;
+    margin-top: 10px;
+}
+
+.title {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.price {
+    font-size: 14px;
+    font-weight: bold;
+}
