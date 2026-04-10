@@ -93,11 +93,26 @@
 }
 
 /* SIZES */
+.sizes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
 .sizes span {
+    /* flex: 0 0 calc(33.333% - 6px); */
     border: 1px solid #ddd;
-    padding: 6px 10px;
-    margin-right: 5px;
+    padding: 8px;
     cursor: pointer;
+    font-size: 15px;
+    text-align: center;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.sizes span:hover {
+    background: black;
+    color: white;
 }
 
 /* COLORS */
@@ -107,7 +122,6 @@
     display: inline-block;
     border-radius: 50%;
     margin-right: 6px;
-    cursor: pointer;
 }
 
 .black {
